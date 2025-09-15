@@ -3,6 +3,8 @@
 Dieser Adapter integriert **baresip** (SIP-Client) in ioBroker.  
 Damit kannst du SIP-Anrufe direkt aus ioBroker steuern, z. B. für Türsprechstellen oder Telefonanlagen.
 
+Aber Vorsicht! Besser nicht installieren. Ich habe das hier mit ChatGPT zusammengebastelt! :-)
+
 ---
 
 ## ✨ Features
@@ -32,7 +34,7 @@ sudo apt install baresip
 Falls dein Repository auf GitHub liegt:
 ```bash
 cd /opt/iobroker
-iobroker url https://github.com/<DEINNAME>/iobroker.baresip
+iobroker url https://github.com/Roellen/iobroker.baresip
 ```
 
 ---
