@@ -1,0 +1,21 @@
+{
+  "name": "iobroker.baresip",
+  "version": "0.0.1",
+  "description": "ioBroker Adapter zur Steuerung von baresip (SIP)",
+  "author": {
+    "name": "Dein Name",
+    "email": "dein@mail.de"
+  },
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@iobroker/adapter-core": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

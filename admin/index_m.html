@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset=\"utf-8\">
+    <title>Baresip Adapter</title>
+</head>
+<body>
+    <h3>Baresip Konfiguration</h3>
+    <div>
+        <label for=\"accounts\">SIP Accounts (JSON):</label><br>
+        <textarea id=\"accounts\" style=\"width: 100%; height: 200px;\"></textarea>
+    </div>
+
+    <script type=\"text/javascript\">
+        function load(settings, onChange) {
+            if (!settings) return;
+            document.getElementById(\"accounts\").value = JSON.stringify(settings.accounts || [], null, 2);
+            onChange(true);
+        }
+        function save(callback) {
+            const accounts = JSON.parse(document.getElementById(\"accounts\").value || \"[]\");
+            callback({ accounts });
+        }
+    </script>
+</body>
+</html>

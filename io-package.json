@@ -1,0 +1,101 @@
+{
+  "common": {
+    "name": "baresip",
+    "version": "0.0.1",
+    "title": "Baresip Adapter",
+    "titleLang": {
+      "en": "Baresip Adapter",
+      "de": "Baresip Adapter"
+    },
+    "desc": {
+      "en": "Control baresip from ioBroker",
+      "de": "Steuert baresip aus ioBroker"
+    },
+    "authors": [
+      "Dein Name <dein@mail.de>"
+    ],
+    "license": "MIT",
+    "platform": "Javascript/Node.js",
+    "mode": "daemon",
+    "icon": "baresip.png",
+    "enabled": true,
+    "extIcon": "https://raw.githubusercontent.com/<DEINNAME>/iobroker.baresip/main/admin/baresip.png",
+    "readme": "https://github.com/<DEINNAME>/iobroker.baresip/blob/main/README.md",
+    "loglevel": "info",
+    "type": "telephony",
+    "compact": true,
+    "connectionType": "local",
+    "dataSource": "push",
+    "dependencies": [
+      {
+        "js-controller": ">=3.3.0"
+      }
+    ]
+  },
+  "native": {
+    "accounts": []
+  },
+  "objects": [],
+  "instanceObjects": [
+    {
+      "_id": "control.dial",
+      "type": "state",
+      "common": {
+        "name": "Dial number",
+        "type": "string",
+        "role": "text",
+        "read": false,
+        "write": true
+      },
+      "native": {}
+    },
+    {
+      "_id": "control.accept",
+      "type": "state",
+      "common": {
+        "name": "Accept call",
+        "type": "boolean",
+        "role": "button",
+        "read": false,
+        "write": true
+      },
+      "native": {}
+    },
+    {
+      "_id": "control.hangup",
+      "type": "state",
+      "common": {
+        "name": "Hangup call",
+        "type": "boolean",
+        "role": "button",
+        "read": false,
+        "write": true
+      },
+      "native": {}
+    },
+    {
+      "_id": "status.state",
+      "type": "state",
+      "common": {
+        "name": "Call state",
+        "type": "string",
+        "role": "value",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "status.lastIncoming",
+      "type": "state",
+      "common": {
+        "name": "Last incoming number",
+        "type": "string",
+        "role": "value",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    }
+  ]
+}
